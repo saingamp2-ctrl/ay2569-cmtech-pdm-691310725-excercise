@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+	<body>
+	<h2>Shopping Cart</h2>
+	<p id = "demo"></p>
+	<script>
+		let price = 20;
+		let quantity= 3;
+	</script>
+	<script>
+		let total = price * quantity;
+		total += 5;
+		let isBig = total > 50;
+		document.getElementById("demo").innerHTML = "Total: " + total + ", big order:" + isBig;
+	</script>
+</body>
+</html>
